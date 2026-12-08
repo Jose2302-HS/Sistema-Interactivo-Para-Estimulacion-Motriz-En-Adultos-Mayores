@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a49474ca656c84bafc9c1d2dce1a27, type: 3}
+  m_Name: Config_Trayectoria
+  m_EditorClassIdentifier: 
+  nombreVisible: "Sigue el c\xEDrculo"
+  descripcionCorta: "Sigue con tu mano el c\xEDrculo que se mueve."
+  instruccion: "Ver\xE1s un c\xEDrculo amarillo que se mueve despacio. Sigue el c\xEDrculo
+    con tu mano: el c\xEDrculo azul es tu mano. Cuando lo alcances, se pondr\xE1
+    verde."
+  orden: 2
+  usaUnaMano: 1
+  incluirEnSesionGuiada: 1
+  evaluacion:
+    tiempoObjetivoSeg: 8
+    umbralPrincipal: 0.25
+    umbralSecundario: -0.3
+    factorPerdidaProgreso: 0.5
+    toleranciaPerdidaSeg: 0.25
+    visibilidadMinima: 0.5
+    permitirManoFueraDeVista: 1
+    alturaMaximaManoFueraDeVista: 0
+    repeticionesObjetivo: 10
+    pausaMaximaSeg: 6
+    retardoMinSeg: 1.5
+    retardoMaxSeg: 3
+    tiempoConfirmacionSeg: 0.4
+    pausaAciertoSeg: 1
+  tiempoMaximoSeg: 180
+  retrasoFinalSeg: 1.5
+  videosFacil:
+    videoUno: {fileID: 32900000, guid: bbc178b7b50f61d4c8cfe356cdc13cb2, type: 3}
+    videoDos: {fileID: 32900000, guid: c4ad4623a21ae7b46890f89b00f0fb4d, type: 3}
+  videosNormal:
+    videoUno: {fileID: 0}
+    videoDos: {fileID: 0}
+  videosDificil:
+    videoUno: {fileID: 32900000, guid: bbc178b7b50f61d4c8cfe356cdc13cb2, type: 3}
+    videoDos: {fileID: 32900000, guid: c4ad4623a21ae7b46890f89b00f0fb4d, type: 3}

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a49474ca656c84bafc9c1d2dce1a27, type: 3}
+  m_Name: Config_Remo
+  m_EditorClassIdentifier: 
+  nombreVisible: Rema el bote
+  descripcionCorta: Sube y baja un brazo para remar hasta la orilla.
+  instruccion: "Imagina que vas en un bote. Sube y baja un brazo, despacio, como
+    si remaras. Cada vez que subes y bajas, el bote avanza. \xA1Llega hasta la isla!"
+  orden: 0
+  usaUnaMano: 1
+  incluirEnSesionGuiada: 1
+  evaluacion:
+    tiempoObjetivoSeg: 10
+    umbralPrincipal: 0.1
+    umbralSecundario: -0.5
+    factorPerdidaProgreso: 1
+    toleranciaPerdidaSeg: 0.25
+    visibilidadMinima: 0.5
+    repeticionesObjetivo: 10
+    pausaMaximaSeg: 6
+    retardoMinSeg: 1.5
+    retardoMaxSeg: 3
+    tiempoConfirmacionSeg: 0.4
+    pausaAciertoSeg: 1
+  tiempoMaximoSeg: 120
+  retrasoFinalSeg: 2.5
+  videosFacil:
+    videoUno: {fileID: 32900000, guid: 6ba69f547fab0d740980858433f2e325, type: 3}
+    videoDos: {fileID: 32900000, guid: c1018dcceb3b9f0479f3ac595b50cc1b, type: 3}
+  videosNormal:
+    videoUno: {fileID: 0}
+    videoDos: {fileID: 0}
+  videosDificil:
+    videoUno: {fileID: 0}
+    videoDos: {fileID: 0}

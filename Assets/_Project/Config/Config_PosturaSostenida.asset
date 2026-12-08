@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a49474ca656c84bafc9c1d2dce1a27, type: 3}
+  m_Name: Config_PosturaSostenida
+  m_EditorClassIdentifier: 
+  nombreVisible: Brazo arriba
+  descripcionCorta: Levanta un brazo y mantenlo en alto
+  instruccion: "Levanta tu brazo por encima del hombro y mantenlo as\xED unos segundos.
+    Si te cansas, b\xE1jalo y vuelve a intentarlo."
+  orden: 0
+  usaUnaMano: 1
+  evaluacion:
+    tiempoObjetivoSeg: 5
+    umbralPrincipal: 0.5
+    umbralSecundario: -0.3
+    factorPerdidaProgreso: 1
+    toleranciaPerdidaSeg: 0.25
+    visibilidadMinima: 0.5
+  tiempoMaximoSeg: 120

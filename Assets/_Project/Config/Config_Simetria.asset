@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a49474ca656c84bafc9c1d2dce1a27, type: 3}
+  m_Name: Config_Simetria
+  m_EditorClassIdentifier: 
+  nombreVisible: Brazos al mismo nivel
+  descripcionCorta: Levanta los dos brazos a la misma altura.
+  instruccion: "Levanta los dos brazos hasta la altura de los hombros y mantenlos
+    al mismo nivel. Si uno se baja, niv\xE9lalo de nuevo."
+  orden: 1
+  usaUnaMano: 0
+  evaluacion:
+    tiempoObjetivoSeg: 4
+    umbralPrincipal: 0.2
+    umbralSecundario: -0.3
+    factorPerdidaProgreso: 1
+    toleranciaPerdidaSeg: 0.25
+    visibilidadMinima: 0.5
+  tiempoMaximoSeg: 120

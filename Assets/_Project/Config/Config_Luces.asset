@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a49474ca656c84bafc9c1d2dce1a27, type: 3}
+  m_Name: Config_Luces
+  m_EditorClassIdentifier: 
+  nombreVisible: Toca la luz
+  descripcionCorta: Cuando se encienda una luz, levanta la mano de ese lado.
+  instruccion: "Ver\xE1s dos luces, una a cada lado. Cuando una se encienda, levanta
+    la mano de ese mismo lado. Despu\xE9s baja la mano y espera la siguiente."
+  orden: 1
+  usaUnaMano: 0
+  incluirEnSesionGuiada: 1
+  evaluacion:
+    tiempoObjetivoSeg: 5
+    umbralPrincipal: 0
+    umbralSecundario: -0.5
+    factorPerdidaProgreso: 1
+    toleranciaPerdidaSeg: 0.25
+    visibilidadMinima: 0.5
+    permitirManoFueraDeVista: 1
+    alturaMaximaManoFueraDeVista: 0
+    repeticionesObjetivo: 8
+    pausaMaximaSeg: 6
+    retardoMinSeg: 1.5
+    retardoMaxSeg: 3
+    tiempoConfirmacionSeg: 0.4
+    pausaAciertoSeg: 1
+  tiempoMaximoSeg: 180
+  retrasoFinalSeg: 1.5
+  videosFacil:
+    videoUno: {fileID: 32900000, guid: 305d9c99f40c9a449bd3ea99b9463854, type: 3}
+    videoDos: {fileID: 32900000, guid: 009c9016f0ba9ed499909a7a9a3b83c7, type: 3}
+  videosNormal:
+    videoUno: {fileID: 0}
+    videoDos: {fileID: 0}
+  videosDificil:
+    videoUno: {fileID: 32900000, guid: 305d9c99f40c9a449bd3ea99b9463854, type: 3}
+    videoDos: {fileID: 32900000, guid: 009c9016f0ba9ed499909a7a9a3b83c7, type: 3}
